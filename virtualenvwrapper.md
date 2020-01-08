@@ -7,4 +7,13 @@ pip3 install virtualenvwrapper
 export WORKON_HOME=~/ENV
 source /usr/local/bin/virtualenvwrapper.sh
 ```
-3. 
+3. Create a virtual environment.
+```console
+mkvirtualenv example
+```
+In your ~/ENV folder, virtual environment named `example` should be created.
+
+4. Activate
+```console
+workon example
+```
