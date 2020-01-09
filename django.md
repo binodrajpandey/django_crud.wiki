@@ -7,3 +7,8 @@ python -m django --version
 ```
 django-admin startproject django_project
 ```
+### Run project
+```console
+python manage.py runserver
+```
+Now go to `http://127.0.0.1:8000/admin`
