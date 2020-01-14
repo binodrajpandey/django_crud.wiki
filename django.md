@@ -52,3 +52,12 @@ $ tree
 └── ~
 ```
 Link: https://docs.djangoproject.com/en/3.0/intro/tutorial01/
+
+### Additional commands
+```
+pip install djangorestframework
+python manage.py makemigration
+python manage.py makemigrations
+python manage.py migrate
+python manage.py createsuperuser
+```
